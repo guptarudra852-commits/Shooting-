@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Chakra Petch', sans-serif;
+    --font-sans: 'Plus Jakarta Sans', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #0B0F14;
+    color: #F2EFE9;
+    font-family: var(--font-sans);
+    touch-action: none;
+    overscroll-behavior: none;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.hud-stroke {
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.92), 0 0 8px rgba(0, 0, 0, 0.55);
+}
+
+/* Custom thin scrollbars inside settings/lobby modals */
+.tac-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.tac-scroll::-webkit-scrollbar-track {
+  background: rgba(15, 21, 29, 0.7);
+}
+.tac-scroll::-webkit-scrollbar-thumb {
+  background: rgba(216, 199, 174, 0.28);
+  border-radius: 3px;
+}
+.tac-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(232, 122, 36, 0.65);
+}

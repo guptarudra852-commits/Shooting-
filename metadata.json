@@ -1,0 +1,8 @@
+{
+  "name": "OPERATION: BHARAT",
+  "description": "India-inspired 3D tactical multiplayer action game vertical slice with FPP/TPP cameras, futuristic weapons, Unreal Engine mobile graphics scalability architecture, and customizable Android touch controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
